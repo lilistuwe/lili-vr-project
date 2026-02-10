@@ -1,0 +1,2 @@
+/Users/l2-stuwe/Documents/lili vr project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt
+/Users/l2-stuwe/Documents/lili vr project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt
